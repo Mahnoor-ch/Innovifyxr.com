@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR Fire Extinguisher Training Simulator</title>
+
+  <!-- Fonts & Icons -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+ <link rel="shortcut icon" href="assets/images/favicon.ico" />
+  <!-- AOS -->
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Swiper -->
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Main CSS -->
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="ar-project-page">
+ <!-- HEADER -->
+<header>
+  <!-- Desktop Navigation -->
+  <div class="wrap nav">
+    <div class="logo" onclick="location.href='index.html'">
+      <img src="assets/images/logoxr.png" alt="InnovifyXR Logo" style="height:50px;">
+    </div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+     <li><a href="team.html">Our Team</a></li>
+       </ul>
+      </li>
+          <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="ar.html">AR Development</a></li>
+        <li><a href="vr.html">VR Development</a></li>
+        <li><a href="game.html">Game Development</a></li>
+        <li><a href="blockchain.html">Blockchain & Web3</a></li>
+        <li><a href="app.html">Mobile App Development</a></li>
+        <li><a href="webar.html">WebAR Solutions</a></li>
+      </ul>
+    </li>
+        <li><a href="portfolio.html">Our Solution</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+      <!-- RIGHT: CTA BUTTON + MOBILE ICON -->
+    <div class="header-right">
+      <a class="cta-small" href="https://calendly.com/info-innovifyxr">Book a free Consultation</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-nav" id="closeNav" aria-label="Close menu">&times;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+     <li><a href="team.html">Our Team</a></li>
+       </ul>
+      </li>
+          <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="ar.html">AR Development</a></li>
+        <li><a href="vr.html">VR Development</a></li>
+        <li><a href="game.html">Game Development</a></li>
+        <li><a href="blockchain.html">Blockchain & Web3</a></li>
+        <li><a href="app.html">Mobile App Development</a></li>
+        <li><a href="webar.html">WebAR Solutions</a></li>
+      </ul>
+    </li>
+      <li><a href="portfolio.html">Our Solution</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="cta-small" href="https://calendly.com/info-innovifyxr">book a free consultation</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero2" style="background-image:url('assets/images/vr\ fire\ hero.png');">
+  <div class="hero-content2">
+    <h1>VR Fire Extinguisher Training Simulator</h1>
+    <p>Realistic Fire Safety Training in a Risk-Free Virtual Environment</p>
+    <div class="hero-buttons">
+      <a href="contact.html" class="btn primary2">Start Your Project</a>
+      <a href="https://calendly.com/info-innovifyxr" class="btn outline2">Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section class="overview section2">
+  <h2>Project Overview</h2>
+
+  <div class="overview-grid">
+
+    <div class="overview-item">
+      <h4>What the Project Is</h4>
+      <p>
+        A VR fire extinguisher training simulator that teaches fire safety
+        procedures through immersive emergency scenarios.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>Who It’s For</h4>
+      <p>
+        Ideal for workplaces, factories, warehouses, and safety training
+        institutions.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>What Problem It Solves</h4>
+      <p>
+        Enables safe fire response training without real hazards or equipment
+        damage.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>Training Scenarios</h4>
+      <div class="tech-used-list">
+        <span>Office</span>
+        <span>Factory</span>
+        <span>Warehouse</span>
+        <span>Kitchen</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FEATURES -->
+<section class="features section2">
+  <h2>Key Features</h2>
+
+  <div class="features-grid2">
+    <div class="feature-card2">Realistic Fire & Smoke Simulation</div>
+    <div class="feature-card2">PASS Technique Training</div>
+    <div class="feature-card2">Multiple Fire Classes (A, B, C, D)</div>
+    <div class="feature-card2">Interactive Fire Extinguishers</div>
+    <div class="feature-card2">Emergency Decision Making</div>
+    <div class="feature-card2">Live Performance Feedback</div>
+    <div class="feature-card2">Instructor Control Dashboard</div>
+    <div class="feature-card2">Multiplayer Training Mode</div>
+    <div class="feature-card2">Certification & Progress Reports</div>
+    <div class="feature-card2">Scenario-Based Emergency Drills</div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results section2">
+  <h2>Results & Impact</h2>
+
+  <div class="results-content">
+    <p>
+      Organizations using VR fire training have reported improved emergency
+      readiness and faster response times during critical situations.
+    </p>
+    <p>
+      The solution helps reduce training costs, enhances employee confidence,
+      and provides a safe, risk-free environment to practice fire incident
+      scenarios.
+    </p>
+  </div>
+</section>
+
+
+<!-- FINAL BUTTONS -->
+<section class="cta-buttons2">
+  <img src="assets/images/cta btn.jpg" alt="CTA Background" class="cta-bg-img">
+
+  <div class="cta-content2">
+    <h1>Discover the possibilities for your XR business.</h1>
+    <p>Drop us a line, we'll be happy to chat about how we can drive your training outcomes.</p>
+
+    <a href="https://calendly.com/info-innovifyxr" class="btn primary">Get a Quote</a>
+    <a href="portfolio.html" class="btn secondary">Build Your AR Project</a>
+    <a href="contact.html" class="btn outline">Contact Us</a>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container wrap">
+      <div class="footer-logo">
+        <h2>InnovifyXR</h2>
+        <p>We are a creative tech company delivering immersive AR, VR, Game, App, WebAR,
+           and Web3 solutions that help businesses grow, engage, and innovate.</p>
+        <div class="social-icons" style="margin-top:12px">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="ar.html">AR Development</a></li>
+          <li><a href="vr.html">VR Development</a></li>
+          <li><a href="game.html">Game Development</a></li>
+          <li><a href="blockchain.html">Blockchain & Web3</a></li>
+          <li><a href="app.html">Mobile App Development</a></li>
+          <li><a href="webAR.html">WebAR Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">GDPR</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 InnovifyXR. All Rights Reserved.</p>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  </footer>
+  </body>
+  </html>

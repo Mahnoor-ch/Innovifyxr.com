@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR HomeVista</title>
+
+  <!-- Fonts & Icons -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <!-- AOS (Animations) -->
+
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Swiper (Slider) -->
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Favicons -->
+
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png" />
+  <link rel="shortcut icon" href="assets/images/favicon.ico" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="ar-project-page">
+
+ <!-- HEADER -->
+<header>
+  <!-- Desktop Navigation -->
+  <div class="wrap nav">
+    <div class="logo" onclick="location.href='index.html'">
+      <img src="assets/images/logoxr.png" alt="InnovifyXR Logo" style="height:50px;">
+    </div>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+     <li><a href="team.html">Our Team</a></li>
+       </ul>
+      </li>
+          <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="ar.html">AR Development</a></li>
+        <li><a href="vr.html">VR Development</a></li>
+        <li><a href="game.html">Game Development</a></li>
+        <li><a href="blockchain.html">Blockchain & Web3</a></li>
+        <li><a href="app.html">Mobile App Development</a></li>
+        <li><a href="webar.html">WebAR Solutions</a></li>
+      </ul>
+    </li>
+        <li><a href="portfolio.html">Our Solution</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+      <!-- RIGHT: CTA BUTTON + MOBILE ICON -->
+    <div class="header-right">
+      <a class="cta-small" href="https://calendly.com/info-innovifyxr">Book a free Consultation</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="close-nav" id="closeNav" aria-label="Close menu">&times;</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+      <a href="about.html">About ▾</a>
+      <ul class="dropdown-menu">
+     <li><a href="team.html">Our Team</a></li>
+       </ul>
+      </li>
+          <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="ar.html">AR Development</a></li>
+        <li><a href="vr.html">VR Development</a></li>
+        <li><a href="game.html">Game Development</a></li>
+        <li><a href="blockchain.html">Blockchain & Web3</a></li>
+        <li><a href="app.html">Mobile App Development</a></li>
+        <li><a href="webar.html">WebAR Solutions</a></li>
+      </ul>
+    </li>
+      <li><a href="portfolio.html">Our Solution</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="cta-small" href="https://calendly.com/info-innovifyxr">book a free consultation</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero2" style="background-image: url('assets/images/ar\ homevista\ hero.avif');">
+  <div class="hero-content2">
+    <h1>AR HomeVista</h1>
+    <p>Visualize Real Estate & Interiors in Augmented Reality</p>
+    <div class="hero-buttons">
+      <a href="contact.html" class="btn primary2">Start Your Project</a>
+      <a href="https://calendly.com/info-innovifyxr" class="btn outline2">Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section class="overview section2">
+  <h2>Project Overview</h2>
+
+  <div class="overview-grid">
+
+    <div class="overview-item">
+      <h4>What the Project Is</h4>
+      <p>
+        AR HomeVista is an augmented reality solution that allows users to
+        visualize homes, interiors, and properties in real-world space using
+        interactive 3D models.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>Who It’s For</h4>
+      <p>
+        Designed for real estate developers, agents, architects, and property
+        marketers seeking immersive property presentations.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>What Problem It Solves</h4>
+      <p>
+        Enables better understanding of layouts, scale, and design by replacing
+        static floor plans with interactive AR experiences.
+      </p>
+    </div>
+
+    <div class="overview-item">
+      <h4>Technologies Used</h4>
+      <div class="tech-used-list">
+        <span>Unity</span>
+        <span>ARCore</span>
+        <span>ARKit</span>
+        <span>WebXR</span>
+        <span>Three.js</span>
+        <span>8th Wall</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- KEY FEATURES -->
+<section class="features section2">
+  <h2>Key Features</h2>
+
+  <div class="features-grid2">
+    <div class="feature-card2">Real-Scale Property Visualization</div>
+    <div class="feature-card2">Markerless AR Experience</div>
+    <div class="feature-card2">Interactive 3D Home Models</div>
+    <div class="feature-card2">AR Walkthrough View</div>
+    <div class="feature-card2">Interior & Furniture Preview</div>
+    <div class="feature-card2">Customizable Design Themes</div>
+    <div class="feature-card2">Interactive Floor Plans</div>
+    <div class="feature-card2">Real-Time Lighting & Shadows</div>
+    <div class="feature-card2">Cross-Platform Mobile Support</div>
+    <div class="feature-card2">AR Property Comparison</div>
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery section2">
+  <h2>Previews & Screenshots</h2>
+  <div class="gallery-grid2">
+    <img src="assets/images/arrss1.png" alt="AR HomeVista Preview 1">
+    <img src="assets/images/arrss2.png" alt="AR HomeVista Preview 2">
+    <img src="assets/images/arrss3.png" alt="AR HomeVista Preview 3">
+    <img src="assets/images/arrss4.png" alt="AR HomeVista Preview 4">
+  </div>
+
+  <video class="preview-video2" autoplay muted loop controls>
+    <source src="assets/vedios/ar homevista.mp4" type="video/mp4">
+  </video>
+</section>
+
+<!-- RESULTS -->
+<section class="results section2">
+  <h2>Results & Impact</h2>
+
+  <div class="results-content">
+    <p>
+      AR HomeVista allows clients to explore properties in 3D, understand layouts, 
+      and visualize interiors, which increases buyer confidence and engagement.
+    </p>
+    <p>
+      Real estate brands benefit from faster sales cycles, fewer design revisions, 
+      and higher customer satisfaction. The immersive AR experience strengthens 
+      brand reputation and provides a modern, memorable property presentation.
+    </p>
+  </div>
+</section>
+
+<section class="cta-buttons2">
+  <img src="assets/images/cta btn.jpg" alt="CTA Background" class="cta-bg-img">
+
+  <div class="cta-content2">
+    <h1>Discover the possibilities for your XR business.</h1>
+    <p>Drop us a line, we'll be happy to chat about how we can drive your training outcomes.</p>
+
+    <a href="https://calendly.com/info-innovifyxr" class="btn primary">Get a Quote</a>
+    <a href="portfolio.html" class="btn secondary">Build Your AR Project</a>
+    <a href="contact.html" class="btn outline">Contact Us</a>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container wrap">
+      <div class="footer-logo">
+        <h2>InnovifyXR</h2>
+        <p>We are a creative tech company delivering immersive AR, VR, Game, App, WebAR,
+           and Web3 solutions that help businesses grow, engage, and innovate.</p>
+        <div class="social-icons" style="margin-top:12px">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="ar.html">AR Development</a></li>
+          <li><a href="vr.html">VR Development</a></li>
+          <li><a href="game.html">Game Development</a></li>
+          <li><a href="blockchain.html">Blockchain & Web3</a></li>
+          <li><a href="app.html">Mobile App Development</a></li>
+          <li><a href="webAR.html">WebAR Development</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">GDPR</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 InnovifyXR. All Rights Reserved.</p>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  </footer>
+</body>
+</html>
